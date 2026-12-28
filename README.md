@@ -1,2 +1,2 @@
 # varkhall-legal
-Legal pages of VARKHALL: RUNESMITH
+Legal pages of VARKHALL: Forge & Hammer
